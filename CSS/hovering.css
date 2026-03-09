@@ -1,0 +1,197 @@
+/* Header Section Hovering :--------------------------------------------------------------- */
+.nav-section>nav>.nav-links a:hover {
+    color: #12F7D6;
+    transition: 0.3s;
+}
+
+/* nav-links Underline transition : */
+.nav-section>nav>.nav-links>li::before {
+    content: "";
+    position: absolute;
+    background-color: #98FAEC;
+    width: 0%;
+    height: 5%;
+    bottom: 0;
+    right: 50%;
+    transition: all 0.2s ease-in 0.1s;
+} 
+.nav-section>nav>.nav-links>li::after {
+    content: "";
+    position: absolute;
+    background-color: #98FAEC;
+    width: 0%;
+    height: 5%;
+    bottom: 0;
+    left: 50%;
+    transition: all 0.2s ease-in 0.1s;
+}
+.nav-section>nav>.nav-links>li:hover::after {
+    width: 50%;
+}
+.nav-section>nav>.nav-links>li:hover::before {
+    width: 50%;
+}
+
+/* Main Section Hovering : --------------------------------------------------------------------------------*/ 
+
+/* Home-section ---------------------------------------------------------------------------  */
+.extra-info>.social-links:hover {
+    background-color: #1A1E23;
+    color: #FFFFFF;
+}
+/* CV-Button */
+.cv-Btn>button::before {
+    content: "";
+    width: 100%;
+    height: 100%;
+    background-color: #292F36;
+    position: absolute;
+    top: 100%;
+    left: 100%;
+    transition: 0.3s;
+    z-index: -1;
+}
+.cv-Btn>button:hover::before {
+    top: 0;
+    left: 0;
+    transform: rotate(360deg);
+}
+.cv-Btn>button:hover {
+    color: #12F7D6;
+    box-shadow: 0vw 0vw 1vw #98FAEC;
+}
+/* Profile Photo */
+.id-info-top>.id-photo:hover {
+    transform: scale(1.1);
+    transition: 0.3s;
+}
+/* Let's Talk */
+.description-box>h4>a:hover {
+    background-color: #12F7D6;
+    color: #43454D;
+}
+
+/* About Section ----------------------------------------------------------- */
+.readMore-Btn>button::before {
+    content: "";
+    width: 100%;
+    height: 100%;
+    background-color: #1A1E23;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: -1;
+    transition: .3s;
+}
+.readMore-Btn>button:hover::before {
+    top: 0;
+}
+.readMore-Btn>button:hover {
+    color: #12F7D6;
+    box-shadow: 0vw 0vw 1vw #98FAEC;
+}
+
+/* Skills Section :-------------------------------------------------------------------- */
+.skills-boxes>.s-box:hover {
+    transform: scale(1.3);
+}
+.s-box:hover + .s-box, .s-box:has( + .s-box:hover)  {
+    transform: scale(0.9);
+}
+.s-box:hover + .s-box + .s-box, .s-box:has(+ .s-box + .s-box:hover) {
+    transform: scale(0.9);
+}
+.s-box:hover + .s-box + .s-box + .s-box, .s-box:has(+ .s-box + .s-box + .s-box:hover) {
+    transform: scale(0.9);
+}
+.s-box:hover + .s-box + .s-box + .s-box + .s-box, .s-box:has(+ .s-box + .s-box + .s-box + .s-box:hover) {
+    transform: scale(0.9);
+}
+
+
+.qf-desc-content>div::after {
+    content: "";
+    position: absolute;
+    width: 5%;
+    height: 25%;
+    background:linear-gradient(#BA5370,#f4e2d8);
+    left: -3%;
+    top: -1%;
+    z-index: 2;
+    border-radius: 50%;
+}
+/* Projects Section :--------------------------------------------------------------------- */
+
+.project-view-content:hover {
+    transform: translateY(-0.5vw);
+}
+.project-view-content::after {
+    content: "";
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    position: absolute;
+    z-index: 2;
+    border-radius: 0.7vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(0.5vw);
+    font-size: 4vw;
+    transition: 0.5s 0.2s;
+}
+.project-view-content:hover::after {
+    backdrop-filter: blur(0);
+    z-index: -1;
+}
+
+/* Contact Section :------------------------------------------------------------------------------- */
+
+.get-in-touch-form>div>input:hover {
+    transform: translate(0.5vw);
+}
+.get-in-touch-form>.message-submit::before {
+    content: "";
+    width: 100%;
+    height: 100%;
+    background-color: #e6f1fd;
+    position: absolute;
+    top: 100%;
+    left: 100%;
+    transition: 0.3s;
+    z-index: -1;
+}
+.get-in-touch-form>.message-submit:hover::before {
+    top: 0;
+    left: 0;
+    transform: rotate(-360deg);
+}
+.get-in-touch-form>.message-submit:hover {
+    color: #292F36;
+    box-shadow: 0vw 0vw 1vw #98FAEC;
+}
+.connect-with-me-social>a:hover {
+    transform: scale(1.1);
+}
+/* Comment part :-> */
+.comment-form>button:hover {
+    color: #e6f1fd;
+    box-shadow: 0vw 0vw 1vw #98FAEC;
+}
+.comment-form>button::before {
+    content: "";
+    width: 100%;
+    height: 100%;
+    background-color: #1A1E23;
+    position: absolute;
+    top: 100%;
+    left: 0%;
+    transition: 0.3s;
+    z-index: -1;
+}
+.comment-form>button:hover::before {
+    top: 0;
+    left: 0;
+}
+

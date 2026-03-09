@@ -1,0 +1,55 @@
+/* Nav-section */
+@keyframes my-name {
+    0% {
+        transform: translate(-5vw);
+    }
+}
+@keyframes nav-links {
+    0% {
+        transform: translate(5vw);
+    }
+}
+
+/* Home-section : */
+/* profile-card box */
+@keyframes id-card-box {
+    0% {
+        transform: scale(1.15);
+        border-radius: 10%;
+        box-shadow: 0 0 1vw #98FAEC;
+    }
+}
+/* Box2-right */
+@keyframes box2-right {
+    0% {
+        transform: scale(0.7);
+    }
+}
+/* Vertical line : */
+@keyframes blink {
+    0% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+/* About Section :--------------------------------------------------------------- */
+@keyframes bounce {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-1.5vw);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+/* Skills Section :------------------------------------------------------------------- */
